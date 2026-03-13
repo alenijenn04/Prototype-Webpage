@@ -1,0 +1,166 @@
+        body {
+            margin: 0;
+            background-color: antiquewhite;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .mainbar {
+            display: flex;
+            flex: 1;
+            background-color: whitesmoke;
+            color: black;
+            height: 75px;
+            box-shadow: 0px 4px 2px -2px gray;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            padding: 10px 20px;
+            cursor: pointer;
+            border: 2px solid;
+            transition: 0.5s ease;
+            margin-left: 7px;
+            box-shadow: 2px 3px 4px -2px gray;
+        }
+
+        nav ul li:hover {
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: lightcyan;
+        }
+
+        .navbox {
+            display: flex;
+            align-items: right;
+            justify-content: right;
+            width: 100%;
+            margin-right: 4%;
+        }
+
+        .navtitle {
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            width: 100%;
+            margin-left: 4%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .maincontent {
+            background-color: aliceblue;
+            display: flex;
+            justify-content: left;
+            align-items: left;
+            height: 370px;
+            box-shadow: 2px 3px 4px 2px gray;
+        }
+
+        .subcontent {
+            margin-left: 4%;
+            margin-right: 4%;
+            margin-top: 3%;
+        }
+
+        #cvsu-logo {
+            width: 53px;
+            height: 50px;
+        }
+
+        #maintitle {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .lowerboxes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aliceblue;
+            height: 500px;
+            margin-bottom: 40px;
+            box-shadow: 2px 3px 4px 4px gray;
+        }
+
+        .boxleft, .boxmiddle, .boxright {
+            width: 30%;
+            height: 85%;
+            background-color: whitesmoke;
+            margin: 0 10px;
+            box-shadow: 2px 3px 4px -2px gray;
+            border-radius: 5px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.8s ease, background-color 0.8s ease, box-shadow 0.8s ease;
+            transform-origin: center;
+            will-change: transform, background-color;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .boxleft:hover,
+        .boxmiddle:hover,
+        .boxright:hover {
+            transform: scale(1.03);
+            background-color: #d6ecff; /* change to preferred color */
+            box-shadow: 4px 6px 10px -4px rgba(0,0,0,0.25);
+            border: 2px solid black;
+        }
+
+        #lowerboximg {
+            width: 100px;
+            height: 100px;
+            display: block;
+            margin: 0 auto;
+            margin-top: 6%;
+        }
+
+        #plowbox {
+            margin-left: 10%;
+            margin-right: 10%;
+            text-align: center;
+        }
+
+        .keydiv {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: whitesmoke;
+            background-image: url('images/keydivbgim.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 150px;
+            box-shadow: 2px 3px 4px 4px gray;
+            transition: 0.5s ease-in-out;
+        }
+
+        .keydiv:hover {
+            background: url(images/keydivngimhov.jpg);
+            background-size: cover;
+            background-position: center;
+            box-shadow: 2px 3px 4px 4px gray;
+            cursor: pointer;
+            transition: 0.6s ease;
+        }
+
+        .keydivtitle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 30%;
+            border: 2px gray solid;
+            border-radius: 9px;
+            box-shadow: 2px 3px 4px -2px gray;
+        }

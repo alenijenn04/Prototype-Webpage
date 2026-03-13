@@ -1,0 +1,163 @@
+body {
+            margin: 0;
+            background-color: antiquewhite;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .mainbar {
+            display: flex;
+            flex: 1;
+            background-color: whitesmoke;
+            color: black;
+            height: 75px;
+            box-shadow: 0px 4px 2px -2px gray;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            padding: 10px 20px;
+            cursor: pointer;
+            border: 2px solid;
+            transition: 0.5s ease;
+            margin-left: 7px;
+            box-shadow: 2px 3px 4px -2px gray;
+        }
+
+        nav ul li:hover {
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: lightcyan;
+        }
+
+        .navbox {
+            display: flex;
+            align-items: right;
+            justify-content: right;
+            width: 100%;
+            margin-right: 4%;
+        }
+
+        .navtitle {
+            display: flex;
+            align-items: center;
+            justify-content: left;
+            width: 100%;
+            margin-left: 4%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+        #maintitle {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        #cvsu-logo {
+            width: 53px;
+            height: 50px;
+        }
+
+        .homemaincontent {
+            background-color: aliceblue;
+                display: flex;
+                justify-content: left;
+                align-items: left;
+                height: 600px;
+                margin-bottom: 40px;
+                box-shadow: 2px 3px 4px 2px gray;
+                padding-left: 3%;
+                padding-right: 3%;
+        }
+
+        .hmcboxes {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+            margin-top: 40px;
+        }
+
+        .hmclefttop {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 250px;
+            height: 300px;
+            background-color: rgb(252, 252, 252);
+            box-shadow: 2px 3px 4px -2px gray;
+            border-radius: 8px;
+        }
+
+        .hmcimg {
+            position: relative;
+            display: inline-block;
+        }
+
+        .hmcimg img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+
+        .hmcimg:hover img {
+            opacity: 0.5;
+        }
+
+        .hmcimg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 200px;
+            background-image: url('images/pfpangry.jpg');
+            background-size: cover;
+            background-position: center;
+            border: 2px solid black;
+            border-radius: 8px;
+            opacity: 0;;
+            z-index: 1;
+        }
+
+        .hmcimg:hover::before {
+            opacity: 1;
+        }
+
+        .hmcleftbot {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 250px;
+            height: 200px;
+            background-color: rgb(252, 252, 252);
+            box-shadow: 2px 3px 4px -2px gray;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .hmcright {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            justify-content: left;
+            align-items: left;
+            text-align: justify;
+            height: 480px;
+            background-color: rgb(252, 252, 252);
+            box-shadow: 2px 3px 4px -2px gray;
+            border-radius: 8px;
+            margin-left: 20px;
+            padding-right: 20px;
+            padding: 20px;
+        }
